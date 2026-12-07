@@ -7,8 +7,9 @@
 <h1 align="center">CRUD de Cadastro de Pessoa com Java, Spring Boot e Docker</h1>
 
 <p align="center">
-  Projeto backend para gerenciamento de cadastros de pessoas, com operações CRUD completas, desenvolvido com <strong>Java</strong> e <strong>Spring Boot</strong>, e containerizado com <strong>Docker</strong>.<br>
-  Criado durante a <strong>Imersão Cloud DevOps</strong> promovida pela <strong>Alura</strong> em parceria com o <strong>Google</strong>.
+  Aplicação backend REST desenvolvida com <strong>Java</strong> e <strong>Spring Boot</strong>, com o objetivo de disponibilizar operações de gerenciamento de pessoas por meio de uma API.  
+  O projeto implementa operações CRUD (Create, Read, Update e Delete), permitindo cadastrar, consultar, atualizar e excluir registros de pessoas.
+  A aplicação foi desenvolvida durante a <strong>Imersão Cloud DevOps</strong>, promovida pela Alura em parceria com o Google, proporcionando a prática de conceitos de desenvolvimento backend, <strong>integração com banco de dados</strong> e <strong>containerização com Docker</strong>.
 </p>
 
 ---
@@ -16,14 +17,11 @@
 ## Funcionalidades
 
 - ✅ Cadastro de pessoa
+- ✅ Consulta e listagem de pessoas
 - ✅ Atualização de dados
-- ✅ Remoção de cadastro
+- ✅ Remoção de registros
 - ✅ Listagem de pessoas
-- ✅ Integração com banco de dados
+- ✅ Persistência de dados com Spring Data JPA
+- ✅ Integração com banco de dados H2
 - ✅ Documentação da API com Swagger
-
----
-
-## 🔗 Link para Acesso
-
-👉 [Acesse a API no Swagger](https://api-cadastro-pessoa-716863685618.southamerica-east1.run.app/swagger-ui/index.html)
+- ✅ Containerização de aplicação com Docker
